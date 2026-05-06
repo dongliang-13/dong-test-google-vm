@@ -7,7 +7,7 @@ app.use(express.json());
 
 // Routes
 app.get('/', (req, res) => {
-    res.json({ message: 'Hello from Node.js backend!' });
+    res.json({ message: 'Hello from cher wang from dong!' });
 });
 
 app.get('/api/status', (req, res) => {
